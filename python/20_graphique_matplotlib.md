@@ -399,6 +399,13 @@ Pour la syntaxe LaTeX, consultez [WIKIBOOKS : LaTeX/Mathematics](https://en.wiki
 ```py
 formule = r"$V_{sphere} =\dfrac{4}{3} \times \pi \times r^3$"
 ```
+Pour utiliser en même temps le mode raw et les f-strings, on préfixe le chaine avec `fr` :
+```py
+valeur = 0.787
+formule = fr"$\int_0^1 f(x)dx \simeq {valeur}$"
+```
+$\int_0^1 f(x)dx \simeq 0.787$
+
 **Utilisation dans pyplot** :
 
 > Avec Matplotlib, quand on encadre du texte avec `$...$`, il utilise son moteur interne de rendu mathématique (MathText). Ce moteur utilise par défaut une police de caractères (DejaVu Math) approchée de celle de LaTeX mais elle ne donne pas entièrement satisfaction.\
